@@ -1,5 +1,5 @@
 # github-activity
-Sample solution for [github-user-activity](https://roadmap.sh/projects/github-user-activity) project from [roadmap.sh](https://roadmap.sh/)
+Sample solution for [github-user-activity](https://roadmap.sh/projects/github-user-activity) project from roadmap.sh
 
 ## Clone the repo onto your system
 ```
